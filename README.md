@@ -1,6 +1,6 @@
 # Guia de Análise Forense em Logs Linux (`auth.log` e `wtmp`)
 
-Roteiro prático para investigação de intrusões via SSH, rastreamento de sessões e detecção de persistência em sistemas Linux (baseado no laboratório **Brutus**).
+Roteiro prático para investigação de intrusões via SSH, rastreamento de sessões e detecção de persistência em sistemas Linux.
 
 ---
 
