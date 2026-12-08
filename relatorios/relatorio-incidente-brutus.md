@@ -1,4 +1,4 @@
-# Estudo de Caso: Análise Forense de Invasão SSH (Brutus)
+# Estudo de Caso: Análise Forense de Invasão SSH
 
 **Analista:** Pedro Ezequiel Freire de Lima  
 **Arquivos Analisados:** `auth.log` e `wtmp` (via `utmp.py`)  
